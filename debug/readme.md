@@ -1,1 +1,13 @@
+# solidweb.app
 
+### solidweb.app
+
+| Field        | Value |
+|--------------|-------|
+| url          | https://solidweb.app |
+| register     | https://solidweb.app/idp/register |
+| login        | \<dynamic\> |
+| version      | 0.0.230 |
+| mashlib      | 3.1.0 |
+| chat         | https://matrix.to/#/!wGVxVQktxjyORNHQrA:matrix.org?via=matrix.org&via=gitter.im&via=chat.semantic.works |
+| last_touched | 2026-12-02 |
