@@ -12,7 +12,7 @@
   "idpIssuer": "https://solidweb.app",
   "git": true,
   "mashlibCdn": true,
-  "mashlibVersion": "3.1.0",
+  "mashlibVersion": "3.1.2",
   "defaultQuota": "100MB"
 }
 ```
