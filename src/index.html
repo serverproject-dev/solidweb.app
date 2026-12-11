@@ -6,7 +6,7 @@
 <link rel="icon" href="https://www.serverproject.de/favicon.ico" type="image/x-ico; charset=binary"/>
 </head>
 <body>
-<style>
+<style type="text/css" media="screen">
 a:hover {color: red;}
 a
 {
@@ -63,13 +63,32 @@ color: black;
     text-align: center;
     -webkit-box-shadow: 0px 1px 4px #7C4DFF !important;
   }
+  .github-logo {
+      display: inline-block;
+      width: 35px;
+      height: 35px;
+      border-radius: 50%;
+      margin: 0.5rem 0;
+      overflow: hidden;
+      border: 2px solid #bdc3c7;
+      transition: transform 0.3s;
+    }
+     .github-logo:hover {
+      transform: scale(1.1);
+    }
+
+    .github-logo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
 </style>
 <div class="header">
   <div class="header-left">
    <a href="https://solidweb.app/"><img class="logo-img" src="https://www.serverproject.de/logo2.png"></a> 
   </div>
   <div class="header-center">
-    <h1 class="title">Welcome to Javascript Solid Server beta</h1>
+    <h1 class="title">Welcome to JavaScript Solid Server beta</h1>
   </div>
   <div class="header-right" id="integrity">
     <div class="SolidSignInOrSignUpBox">
@@ -93,29 +112,89 @@ color: black;
                background-color: #eef;">Log in</button>
     </div>
   </div>
-<a href = "https://github.com/SolidOS/userguide"><img src="https://solidweb.me/somewhereelse/qm.svg"></a>
+<a href = "https://github.com/SolidOS/userguide"><img src="https://www.serverproject.de/pics/qm.svg"></a>
 </div>
 <h3 style="display:none" id="loggedIn" class="webId"></h3>
-<p align = "center"><img src = "solidemblem_new.svg" alt = "Solid" /></p>
-<hr /><br />
+<p>
+  This is an independent, experimental Solid pod provider run in the EU.
+  Data is hosted in Strasbourg; the platform is monitored
+  (see live status) and runs on a supported, patched operating system.
+  No SLA &mdash; if you need a guaranteed service level, this is not it.
+</p>
 <div>
-<dd>this is javascript-solid-server (jss) 0.0.231 mashlib 3.1.2</dd>
-<dd>experimental (beta testing), backend, we're releasing fast</dd>
-<dd><a href = "/idp/register">Sign up (test)</a></dd>
-<dd>to login please use a <a href = "https://solidproject.org/apps">Solid app</a>, goto <code>https://&#60;pod&#62;.solidweb.app/</code> or simply proceed</dd>
-<br /><hr /><br />
-<a href = "https://jss.live">homepage</a><br />
-<a href = "https://github.com/JavaScriptSolidServer/JavaScriptSolidServer">repo</a><br />
-<a href = "https://www.npmjs.com/package/javascript-solid-server">on npmjs</a><br />
-<a href = "https://github.com/serverproject-dev/solidweb.app/blob/main/LICENSE">license</a><br />
-<a href = "https://monitor.solidweb.app">netdata (maintenance)</a><br />
-<a href = "https://status.solidweb.app">kuma (maintenance)</a><br />
-<a href = "https://github.com/serverproject-dev/solidweb.app">code</a><br />
-<a href = "https://github.com/serverproject-dev/solidweb.app/blob/main/install/readme.md">howto</a><br />
-<a href = "https://serverproject.de/files/solidweb_app_terms.txt">terms</a><br />
-<b>the <a href = "https://solidproject.org">Solid</a> Project</b>
-<br /><br /><br /><br />
-<div align = "center"><a href = "https://meisdata.io/">meisdata.io</a>, <a href = "https://tools.keycdn.com/geo?host=solidweb.app">Strasbourg</a></div>
+<br /><br /><br />
+<div align = "center"><a href = "https://solidos.github.io/mashlib/dist/browse.html">Databrowser</a></div>
+<br /><br /><br />
+</div>
+<br /><br />
+<table align="center" border=1>
+  <thead>
+    <tr>
+      <th>Field</th>
+      <th>Value</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>url</td>
+      <td><a href="https://solidweb.app">https://solidweb.app</a></td>
+    </tr>
+    <tr>
+      <td>type</td>
+      <td>JavaScript Solid Server</td>
+    </tr>
+    <tr>
+      <td>configuration</td>
+      <td>subdomain</td>
+    </tr>
+    <tr>
+      <td>register</td>
+      <td><a href="/idp/register">https://solidweb.app/idp/register</a></td>
+    </tr>
+    <tr>
+      <td>login</td>
+      <td><a
+  href="#solid-login"
+  id="btn-login"
+  style="margin-left: 0.5em;"
+  onclick="event.preventDefault(); if (window.solidlogin) { if (window.solidlogin.webId) window.solidlogin.logout(); else window.solidlogin.login(); }"
+>&#60;dynamic&#62;</a></td>
+    </tr>
+    <tr>
+      <td>version</td>
+      <td>0.0.231</td>
+    </tr>
+    <tr>
+      <td>mashlib</td>
+      <td>3.1.2</td>
+    </tr>
+    <tr>
+      <td>chat</td>
+      <td><a href="https://matrix.to/#/!wGVxVQktxjyORNHQrA:matrix.org?via=matrix.org&amp;via=gitter.im&amp;via=chat.semantic.works">https://matrix.to/#/!wGVxVQktxjyORNHQrA:matrix.org?via=matrix.org&amp;via=gitter.im&amp;via=chat.semantic.works</a></td>
+    </tr>
+    <tr>
+      <td>terms</td>
+      <td><a href = "https://serverproject.de/files/solidweb_app_terms.txt">https://serverproject.de/files/solidweb_app_terms.txt</a></td>
+    </tr>
+    <tr>
+      <td>status</td>
+      <td><a href = "https://status.solidweb.app/status/thing">https://status.solidweb.app/status/thing</a></td>
+    </tr>
+    <tr>
+      <td>last_touched</td>
+      <td>2026-12-11</td>
+    </tr>
+  </tbody>
+</table>
+<br /><br /><br />
+<div align="center">
+<a href="https://github.com/serverproject-dev/solidweb.app/" target="_blank" rel="noopener noreferrer" class="github-logo" title="View on GitHub">
+      <img src="https://serverproject.de/solid-tafel/github_claude.png" alt="GitHub">
+    </a>
+    <div align="center">
+    <p style="font-size: 0.8rem; color: #95a5a6;">
+      <span>v0.0.231</span> | The <a href="https://solidproject.org">Solid</a> Project
+    </p>
 </div>
 <script src = "solidlogin.js"></script>
 </body>
