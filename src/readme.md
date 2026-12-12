@@ -5,7 +5,7 @@
 | Field        | Value |
 |--------------|-------|
 | url          | https://solidweb.app |
-| type         | JavaScript Solid Server |
+| type         | Javascript Solid Server |
 | register     | https://solidweb.app/idp/register |
 | login        | \<dynamic\> |
 | version      | 0.0.231 |
